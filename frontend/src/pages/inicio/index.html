@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>JATIC XV</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Work+Sans:300,400,600,700,900&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Libraries CSS -->
+    <link href="https://www.jatic.mx/lib/font-awesome/css/font-awesome.min.css" rel="stylesheet" />
+    <link href="https://www.jatic.mx/lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="https://www.jatic.mx/lib/venobox/venobox.css" rel="stylesheet" />
+
+  
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header id="header">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div id="logo">
+                <a href="#intro" class="scrollto">
+                    <img src="img/logo.png" alt="Logo" />
+                </a>
+            </div>
+
+            <nav class="navbar navbar-expand-lg navbar-dark">
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarJATIC"
+                    aria-controls="navbarJATIC" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarJATIC">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item active"><a class="nav-link" href="#intro">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#invitados">Invitados</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#programa">Programa</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#lugar">Lugar</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#patrocinadores">Patrocinadores</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#acercajatic">Acerca de JATIC</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#registro">Registro</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="intro">
+        <div class="intro-container">
+            <p class="mb-4 pb-0">
+                Del <span>22</span> al <span>24</span> de Octubre de 2025<br />
+                Universidad Tecnológica de San Luis Río Colorado
+            </p>
+            <img class="img-fluid mt-3" src="img/logo.png" alt="Logo JATIC XV" />
+            <h4 class="mt-4 text-white">JORNADA ACADÉMICA DE TECNOLOGÍAS DE LA INFORMACIÓN Y COMUNICACIÓN</h4>
+            <div id="cuenta"></div>
+        </div>
+    </section>
+
+    <main id="main" class="container my-5">
+        <div id="invitados"></div>
+        <div id="programa"></div>
+        <div id="lugar"></div>
+        <div id="galeria"></div>
+        <div id="patrocinadores"></div>
+        <div id="acercajatic"></div>
+    </main>
+
+    <footer id="footer">
+        <div class="container">
+            <p>&copy; 2024 JATIC XV. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/simplyCountdown.min.js"></script>
+    <script src="js/countdown.js"></script>
+
+    <!-- Script para cargar contenido dinámico -->
+    <script src="js/loadContent.js"></script>
+    <script>
+        function cambiarDia(diaId, boton) {
+            const todosBotones = document.querySelectorAll('.day-btn');
+            todosBotones.forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            const todosDias = document.querySelectorAll('.day-schedule');
+            todosDias.forEach(dia => {
+                dia.classList.remove('active');
+            });
+            
+            boton.classList.add('active');
+            
+            document.getElementById(diaId).classList.add('active');
+        }
+    </script>
+    <script>
+        const galleryData = [
+            {
+                image: "imag/g1.jpg",
+                title: "JATIC 2022",
+                description: "Ciudad sede Hermosillo Sonora",
+                year: "2022"
+            },
+            {
+                image: "imag/g26.jpg", 
+                title: "Taller",
+                description: "Tu primer videojuego 2D en Unity",
+                year: "2022"
+            },
+            {
+                image: "imag/g3.jpg",
+                title: "Taller", 
+                description: "Talleres prácticos de programación y desarrollo web",
+                year: "2021"
+            },
+            {
+                image: "imag/g4.JPG",
+                title: "UTSLRC",
+                description: "Presente en Cd. Obregón, Sonora",
+                year: "2020"
+            },
+            {
+                image: "imag/g5.jpg",
+                title: "Taller",
+                description: "Creación de videojuego con Unity en 2D",
+                year: "2019"
+            },
+            {
+                image: "imag/g6.jpg",
+                title: "JATIC 2023", 
+                description: "Ceremonia de inauguración",
+                year: "2023"
+            },
+            {
+                image: "imag/g7.jpg",
+                title: "Conferencia",
+                description: "Universidad Tecnologica del Sur de Sonora",
+                year: "2017"
+            },
+            {
+                image: "imag/g9.jpg",
+                title: "Taller",
+                description: "Aprende programacion con robotica lego",
+                year: "2016"
+            },
+            {
+                image: "imag/g10.jpg",
+                title: "JATIC 2024",
+                description: "Auditorio UT Nogales",
+                year: "2024"
+            },
+            {
+                image: "imag/g11.jpg",
+                title: "JATIC 2023",
+                description: "Profesores asistentes a las conferencias",
+                year: "2014"
+            },
+            {
+                image: "imag/g12.jpg",
+                title: "JATIC 2022",
+                description: "UTSLRC presente en Hermosillo, Sonora",
+                year: "2013"
+            },
+            {
+                image: "imag/g14.jpg",
+                title: "UTSLRC",
+                description: "Presentes en UT Nogales",
+                year: "2012"
+            },
+            {
+                image: "imag/g17.jpg",
+                title: "Docentes en JATIC 2024",
+                description: "De la Universidad de San Luis Rio Colorado",
+                year: "2011"
+            },
+            {
+                image: "imag/g18.jpg",
+                title: "Taller",
+                description: "Entrega de reconocimiento por taller de programacion con lego",
+                year: "2010"
+            },
+            {
+                image: "imag/g19.jpg",
+                title: "Docentes en JATIC 2023",
+                description: "De la Universidad de San Luis Rio Colorado",
+                year: "2009"
+            },
+            {
+                image: "imag/g22.jpg",
+                title: "Taller",
+                description: "Entraga de reconocimiento taller programacion legos",
+                year: "2008"
+            },
+            {
+                image: "imag/g23.jpg",
+                title: "Taller",
+                description: "Aprende programacion en aplicacion robotica de legos con Ing. Yasohara Hernandez",
+                year: "2007"
+            },
+            {
+                image: "imag/g25.jpg",
+                title: "Taller",
+                description: "Entrega de reconocimiento taller Tu primer videojuego en Unity 2D",
+                year: "2006"
+            },
+            {
+                image: "imag/g26.jpg",
+                title: "Taller",
+                description: "Fortalecimiento de conocimiento de programacion",
+                year: "2005"
+            },
+            {
+                image: "imag/g27.jpg",
+                title: "JATIC Reconocimiento",
+                description: "Ing. Yohani Valdez, taller Unity2D",
+                year: "2004"
+            },
+            {
+                image: "imag/g8.jpg",
+                title: "JATIC Nogales",
+                description: "Aprendizaje colaborativo entre universidades hermanas",
+                year: "2003"
+            },
+            {
+                image: "imag/g13.jpg",
+                title: "JATIC Presídium ",
+                description: "Inauguración Jatic XIV",
+                year: "2002"
+            },
+            {
+                image: "imag/g24.jpg",
+                title: "Taller",
+                description: "Programación de videojuegos ",
+                year: "2001"
+            },
+            {
+                image: "imag/g2.jpg",
+                title: "JATIC 2022",
+                description: "Inauguración Jatic XIII",
+                year: "2000"
+            }
+        ];
+
+        let currentPhotoIndex = 0;
+
+        function changePhoto(index) {
+            currentPhotoIndex = index;
+            updateMainPhoto();
+            updateThumbnails();
+        }
+
+        function prevPhoto() {
+            currentPhotoIndex = (currentPhotoIndex - 1 + galleryData.length) % galleryData.length;
+            updateMainPhoto();
+            updateThumbnails();
+        }
+
+        function nextPhoto() {
+            currentPhotoIndex = (currentPhotoIndex + 1) % galleryData.length;
+            updateMainPhoto();
+            updateThumbnails();
+        }
+
+        function updateMainPhoto() {
+            const mainImage = document.getElementById('mainImage');
+            const mainTitle = document.getElementById('mainTitle');
+            const mainDescription = document.getElementById('mainDescription');
+            
+            mainImage.src = galleryData[currentPhotoIndex].image;
+            mainImage.alt = galleryData[currentPhotoIndex].title;
+            mainTitle.textContent = galleryData[currentPhotoIndex].title;
+            mainDescription.textContent = galleryData[currentPhotoIndex].description;
+        }
+
+        function updateThumbnails() {
+            const thumbnails = document.querySelectorAll('.thumbnail');
+            thumbnails.forEach((thumb, index) => {
+                if (index === currentPhotoIndex) {
+                    thumb.classList.add('active');
+                } else {
+                    thumb.classList.remove('active');
+                }
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            updateMainPhoto();
+            updateThumbnails();
+        });
+    </script>
+</body>
+</html>

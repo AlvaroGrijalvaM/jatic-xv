@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle del Invitado - Saúl Sanzur</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            margin-bottom: 30px;
+            color: #e38007;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        
+        .back-button:hover {
+            color: #c96f06;
+        }
+        
+        .speaker-detail {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .speaker-header {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 40px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+            border-bottom: 1px solid #eaeaea;
+        }
+        
+        .speaker-image {
+            flex: 0 0 300px;
+            margin-right: 40px;
+        }
+        
+        .speaker-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .speaker-basic-info {
+            flex: 1;
+        }
+        
+        .speaker-basic-info h1 {
+            color: #2c3e50;
+            margin-top: 0;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+        
+        .speaker-title {
+            color: #e38007;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .speaker-company {
+            color: #7f8c8d;
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+        }
+        
+        .speaker-topic {
+            display: inline-block;
+            background: #f8f9fa;
+            color: #34495e;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: 500;
+            margin-top: 10px;
+            border: 1px solid #eaeaea;
+        }
+        
+        .speaker-content {
+            padding: 0 40px 40px;
+        }
+        
+        .speaker-bio, .speaker-presentation {
+            margin-bottom: 40px;
+        }
+        
+        .speaker-content h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #e38007;
+            padding-bottom: 10px;
+            margin-top: 0;
+            font-size: 1.5rem;
+        }
+
+        .speaker-bio p {
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+
+        .presentation-title {
+            color: #2c3e50;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .presentation-divider {
+            border: none;
+            height: 2px;
+            background: linear-gradient(90deg, #e38007, transparent);
+            margin: 20px 0;
+        }
+
+        .presentation-description {
+            line-height: 1.6;
+            font-size: 1rem;
+            text-align: justify;
+        }
+
+        .presentation-description p {
+            margin-bottom: 15px;
+        }
+
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #eaeaea, transparent);
+            margin: 30px 0;
+        }
+        
+        .highlight-box {
+            background: #fff9f0;
+            border-left: 4px solid #e38007;
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 20px 0;
+        }
+        
+        .highlight-box p {
+            margin: 0;
+        }
+        
+        .academic-degree {
+            color: #2c3e50;
+            font-weight: 600;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eaeaea;
+        }
+        
+        @media (max-width: 768px) {
+            .speaker-header {
+                padding: 20px;
+                flex-direction: column;
+            }
+            
+            .speaker-image {
+                flex: 0 0 auto;
+                margin-right: 0;
+                margin-bottom: 20px;
+            }
+            
+            .speaker-content {
+                padding: 0 20px 20px;
+            }
+            
+            .speaker-basic-info h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html#speakers" class="back-button">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-right: 8px;">
+                <path d="M10 12L6 8L10 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Volver a la lista de invitados
+        </a>
+        
+        <div class="speaker-detail">
+            <div class="speaker-header">
+                <div class="speaker-image">
+                    <img src="imagenes/invi6.jpg" alt="Saúl Sanzur">
+                </div>
+                <div class="speaker-basic-info">
+                    <h1>Saúl Omar Silva Sanzur</h1>
+                    <p class="speaker-title">Desarrollador de Negocios Regionales</p>
+                    <p class="speaker-company">Dahua Technology</p>
+                    <p class="speaker-topic">De la idea al negocio: la fórmula para emprender en la era de la seguridad inteligente</p>
+                </div>
+            </div>
+            
+            <div class="speaker-content">
+                <div class="speaker-bio">
+                    <h2>Resumen académico</h2>
+                    <p class="academic-degree">Licenciado en Finanzas por la Universidad de Sonora</p>
+                    <p>Con más de 10 años de experiencia especializándose en la interacción entre la tecnología y los negocios. Su trayectoria demuestra que una carrera no limita tu futuro, sino que es el punto de partida para crear uno único.</p>
+                    <p>Comenzó en el ámbito financiero y mediante certificaciones profesionales en Inteligencia Artificial y Seguridad Electrónica con Dahua Technology y algunos otros fabricantes más, construyó el perfil que hoy le permite liderar como Gerente de Desarrollo de Negocios Regionales.</p>
+                    <p>Ha coordinado equipos de más de 200 profesionales, gestionado 26 marcas de tecnología e implementado soluciones de seguridad inteligente en los 32 estados del país.</p>
+                    <p>Hoy, transforma conceptos técnicos complejos — como control de acceso con reconocimiento facial y análisis de video con IA — en estrategias comerciales exitosas y modelos de negocio rentables. Su camino prueba que el valor más grande está en conectar disciplinas y que las oportunidades no están en lo que ya existe, sino en lo que puedes crear al unir lo aparentemente desconectado.</p>
+                </div>
+                
+                <div class="section-divider"></div>
+                
+                <div class="speaker-presentation">
+                    <h2>Presentación</h2>
+                    <h3 class="presentation-title">De la idea al negocio: la fórmula para emprender en la era de la seguridad inteligente</h3>
+                    <hr class="presentation-divider">
+                    <div class="presentation-description">
+                        <div class="highlight-box">
+                            <p><strong>Descripción:</strong></p>
+                            <p>Esta ponencia no es otra charla técnica sobre inteligencia artificial. Es un mapa claro y práctico para aquellos que quieren cruzar el puente entre el conocimiento académico y la creación de negocios reales y rentables en el dinámico campo de la seguridad electrónica.</p>
+                            <p>Acompaña a Saúl Sanzur, Desarrollador de Negocios Regionales para Dahua Technology, en una sesión donde desglosaremos la "fórmula" que conecta la tecnología de vanguardia con las finanzas sólidas y la estrategia comercial.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

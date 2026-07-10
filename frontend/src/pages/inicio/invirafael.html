@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle del Invitado - Rafael Alduenda</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            margin-bottom: 30px;
+            color: #e38007;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        
+        .back-button:hover {
+            color: #c96f06;
+        }
+        
+        .speaker-detail {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .speaker-header {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 40px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+            border-bottom: 1px solid #eaeaea;
+        }
+        
+        .speaker-image {
+            flex: 0 0 300px;
+            margin-right: 40px;
+        }
+        
+        .speaker-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .speaker-basic-info {
+            flex: 1;
+        }
+        
+        .speaker-basic-info h1 {
+            color: #2c3e50;
+            margin-top: 0;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+        
+        .speaker-title {
+            color: #e38007;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .speaker-company {
+            color: #7f8c8d;
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+        }
+        
+        .speaker-topic {
+            display: inline-block;
+            background: #f8f9fa;
+            color: #34495e;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: 500;
+            margin-top: 10px;
+            border: 1px solid #eaeaea;
+        }
+        
+        .speaker-content {
+            padding: 0 40px 40px;
+        }
+        
+        .speaker-bio, .speaker-presentation {
+            margin-bottom: 40px;
+        }
+        
+        .speaker-content h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #e38007;
+            padding-bottom: 10px;
+            margin-top: 0;
+            font-size: 1.5rem;
+        }
+
+        .speaker-bio p {
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+
+        .presentation-title {
+            color: #2c3e50;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .presentation-divider {
+            border: none;
+            height: 2px;
+            background: linear-gradient(90deg, #e38007, transparent);
+            margin: 20px 0;
+        }
+
+        .presentation-description {
+            line-height: 1.6;
+            font-size: 1rem;
+            text-align: justify;
+        }
+
+        .presentation-description p {
+            margin-bottom: 15px;
+        }
+
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #eaeaea, transparent);
+            margin: 30px 0;
+        }
+        
+        .highlight-box {
+            background: #fff9f0;
+            border-left: 4px solid #e38007;
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 20px 0;
+        }
+        
+        .highlight-box p {
+            margin: 0;
+        }
+        
+        .academic-degree {
+            color: #2c3e50;
+            font-weight: 600;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eaeaea;
+        }
+        
+        @media (max-width: 768px) {
+            .speaker-header {
+                padding: 20px;
+                flex-direction: column;
+            }
+            
+            .speaker-image {
+                flex: 0 0 auto;
+                margin-right: 0;
+                margin-bottom: 20px;
+            }
+            
+            .speaker-content {
+                padding: 0 20px 20px;
+            }
+            
+            .speaker-basic-info h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html#speakers" class="back-button">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-right: 8px;">
+                <path d="M10 12L6 8L10 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Volver a la lista de invitados
+        </a>
+        
+        <div class="speaker-detail">
+            <div class="speaker-header">
+                <div class="speaker-image">
+                    <img src="imagenes/invi5.png" alt="Rafael Alduenda">
+                </div>
+                <div class="speaker-basic-info">
+                    <h1>Lic. Rafael Alduenda</h1>
+                    <p class="speaker-title">Director de Operaciones</p>
+                    <p class="speaker-company">Capptus</p>
+                    <p class="speaker-topic">Agentes autónomos por medio de Inteligencia Artificial "Agentforce"</p>
+                </div>
+            </div>
+            
+            <div class="speaker-content">
+                <div class="speaker-bio">
+                    <h2>Resumen académico</h2>
+                    <p class="academic-degree">Licenciado en Negocios Internacionales | CETYS Universidad, Mexicali</p>
+                    <p>Cuenta con más de 20 años de experiencia en tecnología y negocios, especializado en soluciones Salesforce, ecosistema en el que ha participado por más de 18 años, siendo pionero en implementaciones en México. Cuenta con más de cuatro certificaciones otorgadas por Salesforce.com, además de ser reconocido como una de las voces más reconocidas de la práctica.</p>
+                    <p>En 2013, fundó Capptus, empresa en la que actualmente se desempeña como Director Operaciones y Summit Partner de Salesforce. Bajo su liderazgo, Capptus ha experimentado un crecimiento anual sostenido a doble dígito.</p>
+                    <p>Anteriormente, ocupó el cargo de Subdirector de Soluciones TI en Adquira México, una joint venture entre BBVA y Grupo Telefónica. Además, cursó estudios en la Fachhochschule Aachen, Alemania, como parte de su formación académica.</p>
+                    <p>Su trayectoria y visión empresarial le valieron el reconocimiento como finalista del programa Entrepreneur of the Year 2024 de Ernst & Young.</p>
+                </div>
+                
+                <div class="section-divider"></div>
+                
+                <div class="speaker-presentation">
+                    <h2>Presentación</h2>
+                    <h3 class="presentation-title">Agentes autónomos por medio de Inteligencia Artificial "Agentforce"</h3>
+                    <hr class="presentation-divider">
+                    <div class="presentation-description">
+                        <div class="highlight-box">
+                            <p><strong>Descripción:</strong></p>
+                            <p>Agentforce es una plataforma impulsada por Salesforce para crear agentes autónomos de inteligencia artificial que no solo generan respuestas o recomendaciones, sino que también ejecutan acciones dentro de sistemas y procesos empresariales.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
